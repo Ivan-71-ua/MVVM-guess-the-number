@@ -1,0 +1,21 @@
+<component name="MainScene" extends="Scene" initialFocus="mainController">
+
+    <interface>
+        <field id="exitApp" type="boolean" value="false" />
+
+        <function name="show" />
+        <function name="showLoadingIndicator" />
+    </interface>
+
+    <children>
+        <NavigationController id="mainController">
+            <TestScreen />
+        </NavigationController>
+    </children>
+
+    <script type="text/brightscript" uri="MainScene.brs" />
+    <script type="text/brightscript" uri="appBeaconUtil.brs" />
+    <script type="text/brightscript" uri="deepLinkingLogic.brs" />
+    <script type="text/brightscript" uri="../Classes/Utils/PAType.brs" />
+    <script type="text/brightscript" uri="../Classes/Utils/Enums/PAControlEnums.brs" />
+</component>

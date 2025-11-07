@@ -1,0 +1,16 @@
+<component name="URLRequest" extends="ContentNode">
+
+    <interface>
+        <field id="url" type="string" />
+        <field id="method" type="string" value="GET" />
+        <field id="bodyObject" type="assocarray" />
+        <field id="querryParams" type="assocarray" />
+        <field id="requestHeaders" type="assocarray" />
+
+        <function name="getUrl" />
+        <function name="getBodyString" />
+        <function name="getHeaders" />
+    </interface>
+
+    <script type="text/brightscript" uri="URLRequest.brs" />
+</component>

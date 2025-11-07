@@ -1,0 +1,12 @@
+<component name="NetworkTask" extends="Task">
+
+    <interface>
+        <field id="requestTimeOut" type="integer" value="15000" />
+
+        <field id="request" type="node" />
+        <field id="response" type="assocarray" />
+    </interface>
+
+    <script type="text/brightscript" uri="RESTClient.brs" />
+    <script type="text/brightscript" uri="NetworkTask.brs" />
+</component>

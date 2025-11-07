@@ -1,0 +1,13 @@
+<component name="URLResponse" extends="ContentNode">
+
+
+    <interface>
+        <field id="response" type="assocarray" />
+        <field id="isSuccess" type="boolean" />
+
+        <function name="initModelWithData" />
+    </interface>
+
+    <script type="text/brightscript" uri="URLResponse.brs" />
+    <script type="text/brightscript" uri="../Utils/PAType.brs" />
+</component>

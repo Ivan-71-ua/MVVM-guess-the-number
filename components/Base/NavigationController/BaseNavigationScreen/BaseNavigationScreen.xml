@@ -1,0 +1,14 @@
+<component name="BaseNavigationScreen" extends="Group">
+
+    <interface>
+        <field id="navigationController" type="node" />
+        <field id="isAnimated" type="boolean" value="true"/>
+
+        <function name="screenWillAppear" />
+        <function name="screenDidAppear" />
+        <function name="screenWillDisappear" />
+        <function name="screenDidDisappear" />
+    </interface>
+
+    <script type="text/brightscript" uri="BaseNavigationScreen.brs" />
+</component>

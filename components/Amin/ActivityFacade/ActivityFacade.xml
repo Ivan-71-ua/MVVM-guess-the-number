@@ -1,0 +1,38 @@
+<component name="ActivityFacade" extends="Group">
+
+    <interface>
+        <!-- Use "control" field to start and stop "ActivityFacade" component -->
+        <!-- Available values are "start" and "stop" -->
+        <field id="control" type="string" onChange="_onControl" alwaysNotify="false"/>
+        <!-- State can be "none", "running" or "stopped" -->
+        <field id="state" type="string" value="none"/>
+
+        <!-- Delay time (in seconds) will be added before run animation on exit -->
+        <field id="delayTime" type="float" value="0"/>
+
+        <field id="busyPoster" type="uri" onChange="_onBusyPoster"/>
+        <field id="text" type="string" value="Loading..." alias="label.text"/>
+    </interface>
+
+    <children>
+        <Rectangle id="rectangle" width="1920" height="1080" color="0x000000DD" opacity="0">
+            <LayoutGroup 
+                id="layoutGroup" 
+                horizAlignment="center" 
+                vertAlignment="center" 
+                itemSpacings="[30]"
+                translation="[960, 540]">
+
+                <BusySpinner id="spinner"/>
+                <Label id="label" text=""/>
+            </LayoutGroup>
+        </Rectangle>
+        <Animation id="animation" duration="0.3" easeFunction="inOutCubic">
+            <FloatFieldInterpolator id="interpolator" key="[0, 1]" fieldToInterp="rectangle.opacity"/>
+        </Animation>
+    </children>
+    
+    <script type="text/brightscript" uri="ActivityFacade.brs" />
+    <script type="text/brightscript" uri="../../Classes/Utils/Enums/PAControlEnums.brs" />
+    <script type="text/brightscript" uri="../../Classes/Utils/PAType.brs" />
+</component>

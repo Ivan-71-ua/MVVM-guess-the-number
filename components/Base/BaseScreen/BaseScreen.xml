@@ -1,0 +1,6 @@
+<component name="BaseScreen" extends="BaseFocusableScreen">
+
+
+    <script type="text/brightscript" uri="BaseScreen.brs" />
+    <script type="text/brightscript" uri="../../Classes/Utils/PAType.brs" />
+</component>

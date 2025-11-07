@@ -1,0 +1,9 @@
+<component name="FocusableLayoutGroup" extends="LayoutGroup">
+
+    <interface>
+        <field id="firstFocusedItemIndex" type="int" value="0" />
+    </interface>
+    
+    <script type="text/brightscript" uri="FocusableGroup.brs" />
+    <script type="text/brightscript" uri="../../Classes/Utils/Enums/PARemoteKeys.brs" />
+</component>

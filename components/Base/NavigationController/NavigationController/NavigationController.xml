@@ -1,0 +1,17 @@
+<component name="NavigationController" extends="BaseNavigationScreen">
+
+    <interface>
+        <function name="showScreen" />
+        <function name="popToScreen" />
+        <function name="popLastScreen" />
+        <function name="popToRootScreen" />
+    </interface>
+
+    <children>
+        <FocusParking id="focusParking" />
+    </children>
+    <script type="text/brightscript" uri="NavigationController.brs" />
+    <script type="text/brightscript" uri="../../../Classes/Utils/Enums/PAControlEnums.brs" />
+    <script type="text/brightscript" uri="../../../Classes/Utils/PAType.brs" />
+    <script type="text/brightscript" uri="../../../Classes/Utils/Enums/PARemoteKeys.brs" />
+</component>

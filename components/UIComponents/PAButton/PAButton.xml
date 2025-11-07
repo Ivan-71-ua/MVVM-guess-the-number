@@ -1,0 +1,43 @@
+<component name="PAButton" extends="Group">
+
+    <interface>
+        <field id="width" type="float" value="210" onChange="_onWidth"/>
+        <field id="minHeight" type="float" value="120" onChange="_onMinHeight"/>
+        <field id="padding" type="vector2D" value="[42, 21]" onChange="_onPadding"/>
+        <field id="itemSpacing" type="float" value="21" onChange="_onItemSpacing"/>
+        
+        <field id="buttonUriFocused" type="uri" value="" onChange="_onButtonUri"/>
+        <field id="buttonUriUnfocused" type="uri" value="" onChange="_onButtonUri"/>
+        <field id="buttonBlendColorFocused" type="color" value="0xffffffff" onChange="_onButtonBlendColor"/>
+        <field id="buttonBlendColorUnfocused" type="color" value="0xffffffff" onChange="_onButtonBlendColor"/>
+
+        <field id="iconWidth" type="float" value="42" onChange="_onIconWidth"/>
+        <field id="iconHeight" type="float" value="42" onChange="_onIconHeight"/>
+        <field id="iconHorizAlign" type="string" value="center" onChange="_onIconHorizAlign"/>
+        <field id="iconUri" type="uri" value="" onChange="_onIconUri"/>
+        <field id="iconUriFocused" type="uri" value="" onChange="_onIconUri"/>
+        <field id="iconUriUnfocused" type="uri" value="" onChange="_onIconUri"/>
+        <field id="iconBlendColorFocused" type="color" value="0xffffffff" onChange="_onIconBlendColor"/>
+        <field id="iconBlendColorUnfocused" type="color" value="0xffffffff" onChange="_onIconBlendColor"/>
+
+        <field id="text" type="string" value="" onChange="_onText"/>
+        <field id="lineSpacing" type="float" value="0" onChange="_onLineSpacing"/> 
+        <field id="textHorizAlign" type="string" value="center" onChange="_onTextHorizAlign"/>
+        <field id="textColor" type="color" value="0x000000" onChange="_onTextColor"/>
+        <field id="textColorFocused" type="color" value="0x000000" onChange="_onTextColor"/>
+        <field id="textColorUnfocused" type="color" value="0xffffff" onChange="_onTextColor"/>
+        <field id="fontSize" type="integer" value="32" onChange="_onFontSize"/> 
+        <field id="fontUri" type="uri" value="" onChange="_onFontUri"/>
+
+        <field id="iconLabelOrder" type="string" value="IconToLable" onChange="_onIconLabelOrder"/>
+        <field id="layoutDirection" type="string" value="horiz" onChange="_onLayoutDirection"/>
+        
+        <field id="buttonSelected" type="boolean" value="false" alwaysNotify="true"/>
+    </interface>
+
+    <children>
+        <Poster id="backgroundPoster" uri=""/>
+    </children>
+
+    <script type="text/brightscript" uri="PAButton.brs" />
+</component>

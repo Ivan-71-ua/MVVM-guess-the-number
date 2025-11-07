@@ -1,0 +1,12 @@
+<component name="FocusParking" extends="Node">
+    <script type = "text/brightscript" >
+        <![CDATA[
+            sub init ()
+                m.top.focusable = true
+            end sub
+            function onKeyEvent(key as String, press as Boolean) as boolean
+                return true
+            end function
+        ]]>
+    </script>
+</component>

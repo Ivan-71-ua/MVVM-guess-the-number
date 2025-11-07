@@ -1,0 +1,13 @@
+<component name="FocusableGroup" extends="Group">
+
+    <interface>
+        <!-- layoutDirection can be "horiz" or "vert" to move focus around -->
+        <field id="layoutDirection" type="string" value="vert" />
+        <field id="firstFocusedItemIndex" type="int" value="0" />
+
+        <function name="resetFocus" />
+    </interface>
+
+    <script type="text/brightscript" uri="FocusableGroup.brs" />
+    <script type="text/brightscript" uri="../../Classes/Utils/Enums/PARemoteKeys.brs" />
+</component>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8" ?>
+
+<component name="PATextEditBox" extends="textEditBox">
+
+<interface>
+    <!-- <field id="label" type="node"/> -->
+    <field id="focusedFontUri" type="uri" onChange="_onFocusedFontUri"/>
+    <field id="unfocusedFontUri" type="uri" onChange="_onUnfocusedFontUri"/>
+    <field id="focusedFontSize" type="integer" onChange="_onFocusedFontSize"/>
+    <field id="unfocusedFontSize" type="integer" onChange="_onUnfocusedFontSize"/>
+    <field id="focusedTextColor" type="color" value="0x000000FF" onChange="_onFocusedTextColor"/>
+    <field id="unfocusedTextColor" type="color" value="0x99999933" onChange="_onUnfocusedTextColor"/>
+    <field id="focusedHintTextColor" type="color" value="0x00FF00FF" onChange="_onFocusedHintTextColor"/>
+    <field id="unfocusedHintTextColor" type="color" value="0x00FF0033" onChange="_onUnfocusedHintTextColor"/>
+    <field id="focusedBackgroundPosterUri" type="uri" value="" onChange="_onFocusedBackgroundPosterUri"/>
+    <field id="unfocusedBackgroundPosterUri" type="uri" value="" onChange="_onUnfocusedBackgroundPosterUri"/>
+
+    <field id="enabledManualFocusStateSetting" type="boolean" value="false"/>
+    <field id="manualFocusState" type="boolean" value="false" onChange="_onManualFocusState"/>
+
+    <field id="selected" type="boolean" value="false" alwaysNotify="true" onChange="_onTopSelected"/>
+    <field id="keyboardDialog" type="node" />
+</interface>
+
+<script type="text/brightscript" uri="PATextEditBox.brs" />
+
+</component>
