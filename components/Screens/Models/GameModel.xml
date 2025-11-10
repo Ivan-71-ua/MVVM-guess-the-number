@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<component name="GameModel" extends="Node">
+	<interface>
+		<field id = "target" type="integer" value="0" />
+		<function name="newTarget" />
+		<function name="getTarget" />
+
+	</interface>
+	<script type="text/brightscript" uri="GameModel.brs" />
+</component>

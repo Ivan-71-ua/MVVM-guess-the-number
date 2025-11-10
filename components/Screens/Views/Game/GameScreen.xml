@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<component name="GameScreen" extends="BaseScreen" initialFocus="kbd">
+	<children>
+		<StandardKeyboardDialog id="kbd" translation="[300,160]" width="1080" />
+	</children>
+	<script type="text/brightscript" uri="GameScreen.brs" />
+</component>
+

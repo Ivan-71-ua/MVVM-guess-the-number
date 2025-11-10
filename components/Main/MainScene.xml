@@ -9,7 +9,7 @@
 
     <children>
         <NavigationController id="mainController">
-            <TestScreen />
+            <WelcomeScreen />
         </NavigationController>
     </children>
 

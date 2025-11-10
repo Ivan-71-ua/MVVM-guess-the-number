@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<component name="GameViewModel" extends="Node">
+	<interface>
+		<function name="evaluate" />
+		<function name="restart" />
+	</interface>
+	<script type="text/brightscript" uri="GameViewModel.brs" />
+	<script type="text/brightscript" uri="../../Classes/Utils/PAType.brs" />
+</component>

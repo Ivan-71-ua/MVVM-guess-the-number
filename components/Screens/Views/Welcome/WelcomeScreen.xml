@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<component name="WelcomeScreen" extends="BaseScreen">
+<children>
+	<FocusableGroup id="fg" layoutDirection="vert" firstFocusedItemIndex="0">
+		<Label id="title" translation="[416,150]"  font="font:LargeBoldSystemFont" text="Welcome to Guess the Number!" />
+		<PAButton id="btnStart" translation="[430,240]" width="420" minHeight="120" />
+		<PAButton id="btnExit" translation="[430,380]" width="420" minHeight="120" />
+	</FocusableGroup>
+</children>
+<script type="text/brightscript" uri="WelcomeScreen.brs" />
+</component>
